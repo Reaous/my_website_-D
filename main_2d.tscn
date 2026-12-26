@@ -1,3 +1,69 @@
 [gd_scene format=3 uid="uid://1mt3lq4sfg1h"]
 
-[node name="Node2D" type="Node2D" unique_id=483796712]
+[ext_resource type="Script" uid="uid://cjuud4dym1oxp" path="res://main_2d.gd" id="1_a68s1"]
+
+[sub_resource type="Theme" id="Theme_bn0o6"]
+
+[node name="Control" type="Control" unique_id=1758204899]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = SubResource("Theme_bn0o6")
+script = ExtResource("1_a68s1")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=644388610]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer" unique_id=1356603176]
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer" unique_id=1485381293]
+layout_mode = 2
+size_flags_vertical = 0
+columns = 2
+
+[node name="Button" type="Button" parent="VBoxContainer/PanelContainer/GridContainer" unique_id=227349672]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Go back?"
+
+[node name="Button2" type="Button" parent="VBoxContainer/PanelContainer/GridContainer" unique_id=1843792105]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Search?"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer" unique_id=1378897504]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/ScrollContainer" unique_id=1591939225]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/ScrollContainer/VBoxContainer" unique_id=960209358]
+custom_minimum_size = Vector2(0, 1000)
+layout_mode = 2
+color = Color(0.31788525, 0.24860784, 0.07681937, 1)
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer/ScrollContainer/VBoxContainer" unique_id=373067332]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RichTextLabel" type="RichTextLabel" parent="VBoxContainer/ScrollContainer/VBoxContainer/PanelContainer" unique_id=1252849435]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+bbcode_enabled = true
+text = "Boo scared yet? Please be."
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
