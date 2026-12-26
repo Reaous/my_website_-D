@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://d0gqsw6r0731o"]
+
+[ext_resource type="Script" uid="uid://bqb8kqnoyvvru" path="res://1.gd" id="1_8xuhg"]
+
+[sub_resource type="Gradient" id="Gradient_xo5xx"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0.041666687, 1)
+colors = PackedColorArray(0, 0.5921569, 0.7529412, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_w7blf"]
+gradient = SubResource("Gradient_xo5xx")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bn0o6"]
+texture = SubResource("GradientTexture1D_w7blf")
+
+[node name="Control" type="Control" unique_id=1046513257]
+custom_minimum_size = Vector2(0, 1500)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 2.0
+offset_right = 6.0
+offset_bottom = 854.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+script = ExtResource("1_8xuhg")
+
+[node name="Panel" type="Panel" parent="." unique_id=140157688]
+layout_mode = 0
+offset_left = -10.0
+offset_top = -17.0
+offset_right = 1149.0
+offset_bottom = 989.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_bn0o6")
+
+[node name="Label" type="Label" parent="." unique_id=1803389748]
+layout_mode = 0
+offset_left = 382.0
+offset_top = 788.0
+offset_right = 715.0
+offset_bottom = 811.0
+theme_override_colors/font_color = Color(1, 0.02745098, 1, 1)
+text = "HIHI"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1770081416]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 117.0
+offset_right = 464.0
+offset_bottom = 157.0
+text = "HELLOW HELLOW"
+
+[node name="Button" type="Button" parent="." unique_id=472072931]
+layout_mode = 0
+offset_left = 390.0
+offset_top = 190.0
+offset_right = 864.0
+offset_bottom = 221.0
+text = "LCICK ME CLICLK ME CLICK ME CLICM ME CLICK ME CLICK ME"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
