@@ -1,0 +1,431 @@
+[gd_scene format=3 uid="uid://dgvl78i7ergf8"]
+
+[ext_resource type="Script" uid="uid://ll27t7rpvytb" path="res://hackernews.gd" id="1_l0255"]
+[ext_resource type="Texture2D" uid="uid://2di4w0cs3ktr" path="res://assests/images/cat_laugh.jpg" id="2_cucf2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7jwkm"]
+bg_color = Color(0.83632696, 0.836327, 0.8363267, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bn0o6"]
+bg_color = Color(0.9409393, 0.4274707, 0.052623585, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1thg2"]
+bg_color = Color(0.9415831, 0.87256515, 0.98531526, 1)
+
+[node name="Control" type="Control" unique_id=527124758]
+custom_minimum_size = Vector2(0, 1500)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+script = ExtResource("1_l0255")
+
+[node name="Background" type="Panel" parent="." unique_id=473823613]
+layout_mode = 0
+offset_right = 1155.0
+offset_bottom = 1757.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_7jwkm")
+
+[node name="Panel" type="Panel" parent="." unique_id=113331021]
+layout_mode = 0
+offset_right = 1149.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_bn0o6")
+
+[node name="HN title" type="RichTextLabel" parent="Panel" unique_id=1776041936]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 9.0
+offset_right = 161.0
+offset_bottom = 49.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 19
+text = "Hacker news"
+
+[node name="Logo kinda" type="RichTextLabel" parent="Panel" unique_id=3526446]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 1.0
+offset_right = 51.0
+offset_bottom = 41.0
+theme_override_font_sizes/normal_font_size = 28
+text = "Y"
+
+[node name="titles ?" type="RichTextLabel" parent="Panel" unique_id=648051604]
+layout_mode = 0
+offset_left = 164.0
+offset_top = 10.0
+offset_right = 670.0
+offset_bottom = 50.0
+theme_override_colors/default_color = Color(0.06469653, 0.06469653, 0.06469653, 1)
+bbcode_enabled = true
+text = "new | past | comments | ask | show | [url]jobs [/url] | submit"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1446959056]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 3.0
+offset_top = 76.0
+offset_right = 3.0
+offset_bottom = 1097.0
+grow_horizontal = 2
+theme_override_constants/separation = 13
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer" unique_id=1752378823]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer" unique_id=1023249919]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer/GridContainer" unique_id=375875028]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer/GridContainer" unique_id=475036207]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer2" type="PanelContainer" parent="VBoxContainer" unique_id=878576761]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer2" unique_id=1014059596]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer2/GridContainer" unique_id=1464099026]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer2/GridContainer" unique_id=1701805601]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer3" type="PanelContainer" parent="VBoxContainer" unique_id=1674500132]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer3" unique_id=405196506]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer3/GridContainer" unique_id=532489080]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer3/GridContainer" unique_id=1746556671]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer4" type="PanelContainer" parent="VBoxContainer" unique_id=363068699]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer4" unique_id=1912112677]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer4/GridContainer" unique_id=1373205969]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer4/GridContainer" unique_id=807463933]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer5" type="PanelContainer" parent="VBoxContainer" unique_id=925776868]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer5" unique_id=1417797808]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer5/GridContainer" unique_id=719863382]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer5/GridContainer" unique_id=1361428117]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer6" type="PanelContainer" parent="VBoxContainer" unique_id=1218831596]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer6" unique_id=1438740455]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer6/GridContainer" unique_id=990585308]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer6/GridContainer" unique_id=1410213790]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer7" type="PanelContainer" parent="VBoxContainer" unique_id=581067788]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer7" unique_id=1936601695]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer7/GridContainer" unique_id=961339910]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer7/GridContainer" unique_id=1318680795]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer8" type="PanelContainer" parent="VBoxContainer" unique_id=1182695176]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer8" unique_id=2087548822]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer8/GridContainer" unique_id=1056678178]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer8/GridContainer" unique_id=1148940443]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer9" type="PanelContainer" parent="VBoxContainer" unique_id=690814220]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer9" unique_id=2034959470]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer9/GridContainer" unique_id=1923524469]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer9/GridContainer" unique_id=334823412]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer10" type="PanelContainer" parent="VBoxContainer" unique_id=915372482]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer10" unique_id=2074471348]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer10/GridContainer" unique_id=888939855]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsecreal"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer10/GridContainer" unique_id=1292998886]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer11" type="PanelContainer" parent="VBoxContainer" unique_id=2017696186]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer11" unique_id=290926024]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer11/GridContainer" unique_id=1041225557]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer11/GridContainer" unique_id=1326247991]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer12" type="PanelContainer" parent="VBoxContainer" unique_id=1469468506]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer12" unique_id=865915199]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer12/GridContainer" unique_id=1651485684]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer12/GridContainer" unique_id=1175822705]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer13" type="PanelContainer" parent="VBoxContainer" unique_id=1036686043]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer13" unique_id=589498425]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer13/GridContainer" unique_id=1932726502]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer13/GridContainer" unique_id=1543796378]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="PanelContainer14" type="PanelContainer" parent="VBoxContainer" unique_id=1750661701]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1thg2")
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/PanelContainer14" unique_id=680574330]
+layout_mode = 2
+columns = 2
+
+[node name="names" type="RichTextLabel" parent="VBoxContainer/PanelContainer14/GridContainer" unique_id=1693157646]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+bbcode_enabled = true
+text = "hacker_opsec"
+fit_content = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer14/GridContainer" unique_id=540678210]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
+bbcode_enabled = true
+text = "The AI overlords are here , what does this mean for the human race?"
+
+[node name="cat" type="TextureRect" parent="." unique_id=2089979665]
+layout_mode = 0
+offset_top = 200.0
+offset_right = 1152.0
+offset_bottom = 420.0
+scale = Vector2(1e-05, 1e-05)
+texture = ExtResource("2_cucf2")
+
+[node name="Button" type="Button" parent="." unique_id=2120838499]
+layout_mode = 0
+offset_left = 1014.0
+offset_top = 43.0
+offset_right = 1136.0
+offset_bottom = 74.0
+text = "go back please"
+
+[connection signal="meta_clicked" from="Panel/titles ?" to="." method="_on_titles__meta_clicked"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

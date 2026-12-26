@@ -1,6 +1,6 @@
 extends Node
 
-signal scene_change(scene_name)
+signal scene_change(scene_name: String)
 
 
 # Called when the node enters the scene tree for the first time.

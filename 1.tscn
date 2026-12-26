@@ -55,10 +55,10 @@ text = "HELLOW HELLOW"
 
 [node name="Button" type="Button" parent="." unique_id=472072931]
 layout_mode = 0
-offset_left = 390.0
-offset_top = 190.0
-offset_right = 864.0
-offset_bottom = 221.0
+offset_left = 642.0
+offset_top = 53.0
+offset_right = 1116.0
+offset_bottom = 84.0
 text = "LCICK ME CLICLK ME CLICK ME CLICM ME CLICK ME CLICK ME"
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
