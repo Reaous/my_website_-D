@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://d2lk1y64poab5"
+path="res://.godot/imported/parrot.gif-67f34ddd1435ada2addb80077e2c4007.tres"
+
+[deps]
+
+source_file="res://assests/gifs/parrot.gif"
+dest_files=["res://.godot/imported/parrot.gif-67f34ddd1435ada2addb80077e2c4007.tres"]
+
+[params]
+
+frames_per_second=30

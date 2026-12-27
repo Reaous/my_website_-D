@@ -419,13 +419,4 @@ offset_bottom = 420.0
 scale = Vector2(1e-05, 1e-05)
 texture = ExtResource("2_cucf2")
 
-[node name="Button" type="Button" parent="." unique_id=2120838499]
-layout_mode = 0
-offset_left = 1014.0
-offset_top = 43.0
-offset_right = 1136.0
-offset_bottom = 74.0
-text = "go back please"
-
 [connection signal="meta_clicked" from="Panel/titles ?" to="." method="_on_titles__meta_clicked"]
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://cwa05epn3hskr"]
+
+[ext_resource type="Texture2D" uid="uid://dc7sdqsu26uhv" path="res://assests/images/wikipedia.png" id="1_ysphw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7jwkm"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="Control" type="Control" unique_id=1867616288]
+custom_minimum_size = Vector2(0, 1900)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = -5.0
+offset_right = 5.0
+offset_bottom = 1247.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+
+[node name="Panel" type="Panel" parent="." unique_id=227064200]
+layout_mode = 0
+offset_left = -589.0
+offset_top = -240.0
+offset_right = 1549.0
+offset_bottom = 1763.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_7jwkm")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=336358230]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 25.0
+offset_right = 1132.0
+offset_bottom = 79.0
+texture = ExtResource("1_ysphw")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1672615235]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 159.0
+offset_right = 380.0
+offset_bottom = 199.0
+theme_override_colors/default_color = Color(0, 0, 0.83137256, 1)
+bbcode_enabled = true
+text = "[url]Crossiants and their contempory history"
+fit_content = true
+scroll_active = false
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=1828219387]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 115.0
+offset_right = 452.0
+offset_bottom = 155.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 27
+theme_override_font_sizes/bold_font_size = 25
+bbcode_enabled = true
+text = "[b]Todays featured articles"
+fit_content = true
+scroll_active = false
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="." unique_id=432754853]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 204.0
+offset_right = 73.0
+offset_bottom = 252.0
+theme_override_colors/default_color = Color(0, 0, 0.83137256, 1)
+theme_override_font_sizes/normal_font_size = 16
+bbcode_enabled = true
+text = "[url] Cats"
+fit_content = true
+scroll_active = false

@@ -1,17 +1,29 @@
 [gd_scene format=3 uid="uid://d0gqsw6r0731o"]
 
 [ext_resource type="Script" uid="uid://bqb8kqnoyvvru" path="res://1.gd" id="1_8xuhg"]
+[ext_resource type="Texture2D" uid="uid://dvxtxg1nvmjdp" path="res://assests/gifs/parrot-ezgif-split/parrot-png-frames/frame_000.png" id="2_sj4ut"]
+[ext_resource type="Texture2D" uid="uid://c4uvchwlug5e7" path="res://assests/gifs/parrot-ezgif-split/parrot-png-frames/frame_001.png" id="3_e348n"]
+[ext_resource type="Texture2D" uid="uid://c67wbygaxyd4j" path="res://assests/gifs/parrot-ezgif-split/parrot-png-frames/frame_002.png" id="4_cckd2"]
+[ext_resource type="Texture2D" uid="uid://qqp85la7gcle" path="res://assests/gifs/parrot-ezgif-split/parrot-png-frames/frame_003.png" id="5_rr1cv"]
+[ext_resource type="Texture2D" uid="uid://bfx0imxmsqfr7" path="res://assests/gifs/parrot-ezgif-split/parrot-png-frames/frame_004.png" id="6_x8dme"]
+[ext_resource type="Texture2D" uid="uid://c1ptg8exnyjai" path="res://assests/gifs/parrot-ezgif-split/parrot-png-frames/frame_005.png" id="7_5eqyn"]
 
-[sub_resource type="Gradient" id="Gradient_xo5xx"]
-interpolation_mode = 2
-offsets = PackedFloat32Array(0.041666687, 1)
-colors = PackedColorArray(0, 0.5921569, 0.7529412, 1, 1, 1, 1, 1)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t5w7q"]
+bg_color = Color(0.9137255, 0.6, 0.6, 1)
 
-[sub_resource type="GradientTexture1D" id="GradientTexture1D_w7blf"]
-gradient = SubResource("Gradient_xo5xx")
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bn0o6"]
-texture = SubResource("GradientTexture1D_w7blf")
+[sub_resource type="AnimatedTexture" id="AnimatedTexture_bn0o6"]
+frames = 6
+frame_0/texture = ExtResource("2_sj4ut")
+frame_1/texture = ExtResource("3_e348n")
+frame_1/duration = 1.0
+frame_2/texture = ExtResource("4_cckd2")
+frame_2/duration = 1.0
+frame_3/texture = ExtResource("5_rr1cv")
+frame_3/duration = 1.0
+frame_4/texture = ExtResource("6_x8dme")
+frame_4/duration = 1.0
+frame_5/texture = ExtResource("7_5eqyn")
+frame_5/duration = 1.0
 
 [node name="Control" type="Control" unique_id=1046513257]
 custom_minimum_size = Vector2(0, 1500)
@@ -33,8 +45,17 @@ layout_mode = 0
 offset_left = -10.0
 offset_top = -17.0
 offset_right = 1149.0
-offset_bottom = 989.0
-theme_override_styles/panel = SubResource("StyleBoxTexture_bn0o6")
+offset_bottom = 2202.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_t5w7q")
+
+[node name="TextureRect" type="TextureRect" parent="Panel" unique_id=1909893277]
+layout_mode = 0
+offset_left = 768.0
+offset_top = 58.0
+offset_right = 1087.0
+offset_bottom = 335.0
+texture = SubResource("AnimatedTexture_bn0o6")
+expand_mode = 1
 
 [node name="Label" type="Label" parent="." unique_id=1803389748]
 layout_mode = 0
@@ -47,18 +68,56 @@ text = "HIHI"
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1770081416]
 layout_mode = 0
-offset_left = 108.0
-offset_top = 117.0
-offset_right = 464.0
-offset_bottom = 157.0
-text = "HELLOW HELLOW"
+offset_left = 161.0
+offset_top = 133.0
+offset_right = 720.0
+offset_bottom = 239.0
+theme_override_font_sizes/normal_font_size = 77
+theme_override_font_sizes/bold_font_size = 18
+bbcode_enabled = true
+text = "YOUR WEBSITE
+"
+fit_content = true
+scroll_active = false
 
-[node name="Button" type="Button" parent="." unique_id=472072931]
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=259418458]
 layout_mode = 0
-offset_left = 642.0
-offset_top = 53.0
-offset_right = 1116.0
-offset_bottom = 84.0
-text = "LCICK ME CLICLK ME CLICK ME CLICM ME CLICK ME CLICK ME"
+offset_left = 597.0
+offset_top = 238.0
+offset_right = 935.0
+offset_bottom = 306.0
+theme_override_font_sizes/normal_font_size = 43
+text = "-by you"
 
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[node name="RichTextLabel3" type="RichTextLabel" parent="." unique_id=2066548415]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 707.0
+offset_right = 488.0
+offset_bottom = 762.0
+theme_override_font_sizes/normal_font_size = 40
+text = "My favroute websites:"
+fit_content = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=195802996]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 791.0
+offset_right = 449.0
+offset_bottom = 1142.0
+
+[node name="hacker news" type="Button" parent="VBoxContainer" unique_id=472072931]
+layout_mode = 2
+text = "Hacker News"
+
+[node name="annas archive" type="Button" parent="VBoxContainer" unique_id=1358461895]
+layout_mode = 2
+text = "Annas Archive"
+
+[node name="wikipedia" type="Button" parent="VBoxContainer" unique_id=1345804758]
+layout_mode = 2
+text = "Wikipedia"
+
+[connection signal="pressed" from="VBoxContainer/hacker news" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/annas archive" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="VBoxContainer/wikipedia" to="." method="_on_wikipedia_pressed"]

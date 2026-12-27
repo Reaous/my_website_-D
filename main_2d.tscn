@@ -42,7 +42,7 @@ layout_mode = 2
 size_flags_vertical = 0
 columns = 2
 
-[node name="Button" type="Button" parent="VBoxContainer/PanelContainer/GridContainer" unique_id=227349672]
+[node name="back" type="Button" parent="VBoxContainer/PanelContainer/GridContainer" unique_id=227349672]
 layout_mode = 2
 size_flags_horizontal = 0
 text = "Go back?"
@@ -82,3 +82,5 @@ text = "Boo scared yet? Please be."
 fit_content = true
 scroll_active = false
 horizontal_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/PanelContainer/GridContainer/back" to="." method="_on_back_pressed"]

@@ -13,3 +13,11 @@ func _process(delta: float) -> void:
 
 func _on_button_pressed() -> void:
 	Globals.scene_change.emit("hackernews.com")
+
+
+func _on_button_2_pressed() -> void:
+	Globals.scene_change.emit("annasarchive.com")
+
+
+func _on_wikipedia_pressed() -> void:
+	Globals.scene_change.emit("wikipedia.com")

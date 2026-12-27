@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://53tk1yktbqsc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2i5oj"]
+bg_color = Color(1.5318628e-05, 8.216426e-05, 0, 0.22745098)
+
+[node name="Control" type="Control" unique_id=1028121781]
+custom_minimum_size = Vector2(0, 1900)
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 2.17
+offset_bottom = -0.16003418
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+
+[node name="Panel" type="Panel" parent="." unique_id=1645753223]
+layout_mode = 0
+offset_left = -341.0
+offset_top = 40.0
+offset_right = 1354.0
+offset_bottom = 1915.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1153001185]
+layout_mode = 0
+offset_left = 127.0
+offset_top = 365.0
+offset_right = 1029.0
+offset_bottom = 1500.0
+theme_override_font_sizes/normal_font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_2i5oj")
+bbcode_enabled = true
+text = "[wave]The library of alexandria burns again once the riches have been plundered by the wealthy [/wave]. No common man shall receive unfettered access to information except the powerful wealthy. This is their verdict . Historians scoff at the common peasents doing nothing at the burning of alexandria , yet here we are again , deep in the circus and entertainment to not see , or worse see and not care about the burning of the library of alexandria , nay i would say it was bigger than the library of alexandria.[shake] I weep for humanity."
+fit_content = true

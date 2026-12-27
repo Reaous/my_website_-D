@@ -27,7 +27,3 @@ func _on_titles__meta_clicked(meta: Variant) -> void:
 		await get_tree().create_timer(1).timeout
 		cat.visible =false
 		job = false
-
-
-func _on_button_pressed() -> void:
-	Globals.scene_change.emit("yourwebsite.com")
