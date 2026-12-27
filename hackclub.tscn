@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://b4gccy4714esx"]
+
+[ext_resource type="Texture2D" uid="uid://b4q5v62hil2ex" path="res://assests/images/wiki_hc.png" id="1_m2ou2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iegc0"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="Control" type="Control" unique_id=605979182]
+custom_minimum_size = Vector2(0, 1000)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 1.0
+offset_right = 4.0
+offset_bottom = 353.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=1267895271]
+layout_mode = 0
+offset_left = -367.0
+offset_top = -186.00002
+offset_right = 1454.0
+offset_bottom = 76.24745
+scale = Vector2(1, 7.9200006)
+theme_override_styles/panel = SubResource("StyleBoxFlat_iegc0")
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=856578935]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 33.0
+offset_right = 278.0
+offset_bottom = 73.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/bold_font_size = 24
+bbcode_enabled = true
+text = "[wave amp=100.] [b]HacK Club"
+fit_content = true
+scroll_active = false
+
+[node name="content" type="RichTextLabel" parent="." unique_id=1714046575]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 83.0
+offset_right = 722.0
+offset_bottom = 681.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 18
+text = "Hack Club is a global nonprofit network of high school computer programming clubs[3] founded in 2014 by Zach Latta and Jonathan Leung.[4] As of April 2026, it includes more than 1,000 high school clubs and over 100,000 students.[5] It has been featured on the Today Show, and profiled in the Wall Street Journal.[6]
+
+Hack Club was founded in 2014 by Zach Latta and Jonathan Leung as hackEDU.[7] At the time, Latta was a 16-year-old who had graduated from El Segundo High School early and was employed by Yo. In June 2015, Latta won a Thiel Fellowship for Hack Club; at this point, he did not plan on attending college.[4] In 2016, Latta and Leung were placed on the Forbes 30 Under 30 list for education. By then, Hack Club was in a total of 62 schools, 16 US states, and 6 countries (United States, Canada, Australia, India, Estonia, and Zimbabwe).[8][4]
+
+In March 2020, Hack Club relocated from Silicon Valley to Shelburne, Vermont.[9] In April 2020, the Hack Club facilitated an AMA (Ask Me Anything) between its members and Elon Musk. The event was originally planned to last 30 minutes, but Musk was impressed enough with the participants to allow it to extend for over an hour.[10][11] In 2021, the organization accepted a $1 million donation from Musk. That same year, the organization had clubs in 400 different schools.[9]
+
+In January 2022, Hack Club had over 20,000 students in clubs located in over 22 countries.[12] In July 2025, the number of students jumped to over 70,000.[13]
+
+"
+fit_content = true
+scroll_active = false
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=458964379]
+layout_mode = 0
+offset_left = 780.0
+offset_top = 57.0
+offset_right = 1297.0
+offset_bottom = 556.0
+texture = ExtResource("1_m2ou2")
+expand_mode = 2
+stretch_mode = 4

@@ -5,18 +5,27 @@ extends Control
 @onready var history :Array[String] = []
 @onready var current_scene_name :String = "yourwebsite.com"
 @onready var is_going_back : bool = false
+@onready var menu_button: MenuButton = $VBoxContainer/PanelContainer/GridContainer/MenuButton
+@onready var bookmark_scenes : Dictionary ={0 : "yourwebsite.com"}
+
 
 ##the webpages scenes uh uh uh im tired asf fuck me
 const HACKERNEWS_COM = preload("uid://dgvl78i7ergf8")
 const _1 = preload("uid://d0gqsw6r0731o")
 const ANNAS_ARCHIVE = preload("uid://53tk1yktbqsc")
 const WIKIPEDIA_COM = preload("uid://cwa05epn3hskr")
+const CROSSAINT = preload("uid://dsq3m08rx37rr")
+const CAT = preload("uid://c2va60k41v351")
+const HACKCLUB = preload("uid://b4gccy4714esx")
 
 
-var dict_names = {"hackernews.com":HACKERNEWS_COM , "yourwebsite.com":_1,"annasarchive.com":ANNAS_ARCHIVE,"wikipedia.com":WIKIPEDIA_COM}
+var dict_names = {"hackernews.com":HACKERNEWS_COM , "yourwebsite.com":_1,"annasarchive.com":ANNAS_ARCHIVE,"wikipedia.com":WIKIPEDIA_COM ,
+					"croissant.com":CROSSAINT , "cat.com":CAT, "hackclub.com":HACKCLUB}
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	var popup: PopupMenu = menu_button.get_popup()
+	popup.id_pressed.connect(_on_menu_button_pressed)
 	Globals.scene_change.connect(change_the_scene)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -44,3 +53,11 @@ func _on_back_pressed() -> void:
 		return
 	is_going_back = true
 	change_the_scene(history.pop_back())
+	
+func _on_menu_button_pressed(id:int)-> void:
+	var popup :PopupMenu = menu_button.get_popup()
+	var index :int = popup.get_item_index(id)
+	for i in popup.item_count:
+		popup.set_item_checked(i,i==index)
+	if bookmark_scenes.has(id):
+		change_the_scene(bookmark_scenes[id])

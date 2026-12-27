@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://dsq3m08rx37rr"]
+
+[ext_resource type="Texture2D" uid="uid://cux7qyurhal2d" path="res://assests/images/wiki_c.png" id="1_p8mcu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bn0o6"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="Control" type="Control" unique_id=2051244082]
+custom_minimum_size = Vector2(0, 1300)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 6.0
+offset_right = 8.0
+offset_bottom = 658.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+
+[node name="Panel" type="Panel" parent="." unique_id=1205416614]
+layout_mode = 0
+offset_left = -367.0
+offset_top = -186.00002
+offset_right = 1454.0
+offset_bottom = 76.24745
+scale = Vector2(1, 7.9200006)
+theme_override_styles/panel = SubResource("StyleBoxFlat_bn0o6")
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=643195665]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 33.0
+offset_right = 278.0
+offset_bottom = 73.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/bold_font_size = 20
+bbcode_enabled = true
+text = "[b] Croissant"
+fit_content = true
+scroll_active = false
+
+[node name="content" type="RichTextLabel" parent="." unique_id=1543595499]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 83.0
+offset_right = 722.0
+offset_bottom = 681.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 18
+text = "A croissant (/krəˈsɑːnt, ˈk(r)wæsɒ̃/;[1] French: [kʁwasɑ̃] ⓘ) is a Viennoiserie in a crescent shape made from a laminated yeast dough that sits between a bread and a puff pastry.[2][3]
+
+It is buttery and flaky, inspired by the shape of the Austrian kipferl, but using the Viennoiserie yeast-leavened laminated dough.[4] Croissants are named for their crescent shape. The dough is layered with butter, rolled and folded several times in succession, then rolled into a thin sheet, in a technique called laminating. The process results in a layered, flaky texture, similar to a puff pastry.
+
+Crescent-shaped breads have been made since the Renaissance, and crescent-shaped cakes possibly since antiquity.[5] The modern croissant was developed in the early 20th century, when French bakers replaced the brioche dough of the kipferl with a yeast-leavened laminated dough.[6]
+
+In the late 1970s, the development of factory-made, frozen, preformed but unbaked dough made them into a fast food that could be freshly baked by unskilled labor. The croissant bakery, notably the La Croissanterie chain, was a French response to American-style fast food,[7] and as of 2008, 30–40% of the croissants sold in French bakeries and patisseries were baked from frozen dough.[8] Croissants are a common part of a continental breakfast in many European countries."
+fit_content = true
+scroll_active = false
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2141119533]
+layout_mode = 0
+offset_left = 810.0
+offset_top = 112.0
+offset_right = 1205.0
+offset_bottom = 489.0
+texture = ExtResource("1_p8mcu")
+expand_mode = 2
+stretch_mode = 4

@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://c2va60k41v351"]
+
+[ext_resource type="Texture2D" uid="uid://d07y38oth5ijy" path="res://assests/images/wiki_cat.png" id="1_hcucf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_52fj1"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="Control" type="Control" unique_id=258224108]
+custom_minimum_size = Vector2(0, 1000)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+
+[node name="Panel" type="Panel" parent="." unique_id=1932870326]
+layout_mode = 0
+offset_left = -367.0
+offset_top = -186.00002
+offset_right = 1454.0
+offset_bottom = 76.24745
+scale = Vector2(1, 7.9200006)
+theme_override_styles/panel = SubResource("StyleBoxFlat_52fj1")
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=610771048]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 33.0
+offset_right = 278.0
+offset_bottom = 73.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/bold_font_size = 20
+bbcode_enabled = true
+text = "[b] Cat. (meow)"
+fit_content = true
+scroll_active = false
+
+[node name="content" type="RichTextLabel" parent="." unique_id=1009015228]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 83.0
+offset_right = 722.0
+offset_bottom = 681.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 18
+text = "The cat (Felis catus), also called domestic cat and house cat, is a small domesticated carnivorous mammal. A member of the family Felidae, it is an obligate carnivore and adept at killing small prey species such as mice and rats with its retractable claws. It has a strong, flexible body, quick reflexes, and sharp teeth. Its night vision and sense of smell are well developed. It is a social species, but a solitary hunter and a crepuscular predator. Cat communication includes meowing, purring, trilling, hissing, growling, grunting, body language, and scent marking. It can hear sounds too faint or too high in frequency for human ears, such as those made by small mammals. It secretes and perceives pheromones. Cat intelligence is evident in its ability to adapt, learn through observation, and solve problems.
+
+Advances in archaeology and genetics have shown that the domestication of the cat started in the Near East around 7500 BCE. Today, the domestic cat occurs across the globe and is valued by humans for companionship and its ability to kill vermin. It is commonly kept as a pet, working cat, and pedigreed cat shown at cat fancy events. Out of the estimated 600 million domestic cats worldwide, 400 million reside in Asia, including 58 million in China. About 73.8 million cats are estimated to live in the United States, and about 10.9 million cats in the United Kingdom. The cat also ranges freely as a feral cat, avoiding human contact. Pet abandonment contributes to increasing of the global feral cat population, which has driven the decline of bird, mammal, and reptile species. Population control includes spaying and neutering."
+fit_content = true
+scroll_active = false
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1358536166]
+layout_mode = 0
+offset_left = 845.0
+offset_top = 62.0
+offset_right = 1362.0
+offset_bottom = 561.0
+texture = ExtResource("1_hcucf")
+expand_mode = 2
+stretch_mode = 4

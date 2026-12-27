@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cwa05epn3hskr"]
 
+[ext_resource type="Script" uid="uid://2jsmv5c6pl31" path="res://wikipedia.com.gd" id="1_1ipaa"]
 [ext_resource type="Texture2D" uid="uid://dc7sdqsu26uhv" path="res://assests/images/wikipedia.png" id="1_ysphw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7jwkm"]
@@ -18,6 +19,7 @@ offset_bottom = 1247.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
+script = ExtResource("1_1ipaa")
 
 [node name="Panel" type="Panel" parent="." unique_id=227064200]
 layout_mode = 0
@@ -75,3 +77,20 @@ bbcode_enabled = true
 text = "[url] Cats"
 fit_content = true
 scroll_active = false
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="." unique_id=1868941363]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 248.0
+offset_right = 187.0
+offset_bottom = 296.0
+theme_override_colors/default_color = Color(0, 0, 0.83137256, 1)
+theme_override_font_sizes/normal_font_size = 16
+bbcode_enabled = true
+text = "[url] HACK CLUB"
+fit_content = true
+scroll_active = false
+
+[connection signal="meta_clicked" from="RichTextLabel" to="." method="_on_rich_text_label_meta_clicked"]
+[connection signal="meta_clicked" from="RichTextLabel3" to="." method="_on_rich_text_label_3_meta_clicked"]
+[connection signal="meta_clicked" from="RichTextLabel4" to="." method="_on_rich_text_label_4_meta_clicked"]

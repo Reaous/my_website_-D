@@ -113,7 +113,7 @@ custom_minimum_size = Vector2(150, 40)
 layout_mode = 2
 theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
 bbcode_enabled = true
-text = "hacker_opsec"
+text = "snifer"
 fit_content = true
 
 [node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer2/GridContainer" unique_id=1701805601]
@@ -121,7 +121,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
 bbcode_enabled = true
-text = "The AI overlords are here , what does this mean for the human race?"
+text = "All electronic are compromised , return to monke"
 
 [node name="PanelContainer3" type="PanelContainer" parent="VBoxContainer" unique_id=1674500132]
 layout_mode = 2
@@ -137,7 +137,7 @@ custom_minimum_size = Vector2(150, 40)
 layout_mode = 2
 theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
 bbcode_enabled = true
-text = "hacker_opsec"
+text = "anime_gurl"
 fit_content = true
 
 [node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer3/GridContainer" unique_id=1746556671]
@@ -161,7 +161,7 @@ custom_minimum_size = Vector2(150, 40)
 layout_mode = 2
 theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
 bbcode_enabled = true
-text = "hacker_opsec"
+text = "coder_342"
 fit_content = true
 
 [node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer4/GridContainer" unique_id=807463933]
@@ -169,7 +169,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
 bbcode_enabled = true
-text = "The AI overlords are here , what does this mean for the human race?"
+text = "Coding is dead , buy my SaaS coding agent now. No bias at all :3"
 
 [node name="PanelContainer5" type="PanelContainer" parent="VBoxContainer" unique_id=925776868]
 layout_mode = 2
@@ -185,7 +185,7 @@ custom_minimum_size = Vector2(150, 40)
 layout_mode = 2
 theme_override_colors/default_color = Color(0.27022192, 0.27022192, 0.2702219, 1)
 bbcode_enabled = true
-text = "hacker_opsec"
+text = "power_mase"
 fit_content = true
 
 [node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/PanelContainer5/GridContainer" unique_id=1361428117]
@@ -193,7 +193,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/default_color = Color(0.2036809, 0.20368093, 0.2036809, 1)
 bbcode_enabled = true
-text = "The AI overlords are here , what does this mean for the human race?"
+text = "The AI overlords are here , what does this mean for the human race? (not a bot defenitly)"
 
 [node name="PanelContainer6" type="PanelContainer" parent="VBoxContainer" unique_id=1218831596]
 layout_mode = 2
