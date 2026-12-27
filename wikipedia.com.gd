@@ -21,3 +21,7 @@ func _on_rich_text_label_3_meta_clicked(meta: Variant) -> void:
 
 func _on_rich_text_label_4_meta_clicked(meta: Variant) -> void:
 	Globals.scene_change.emit("hackclub.com")
+
+
+func _on_rich_text_label_11_meta_clicked(meta: Variant) -> void:
+	Globals.scene_change.emit("1979.com")

@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://dkxepiavpyk4r"
+path="res://.godot/imported/kuzu420-elder-26145.gif-8ffaea246e2ae10d9d2e8af903e6fc47.tres"
+
+[deps]
+
+source_file="res://assests/gifs/kuzu420-elder-26145.gif"
+dest_files=["res://.godot/imported/kuzu420-elder-26145.gif-8ffaea246e2ae10d9d2e8af903e6fc47.tres"]
+
+[params]
+
+frames_per_second=30

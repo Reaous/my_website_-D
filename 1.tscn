@@ -7,6 +7,14 @@
 [ext_resource type="Texture2D" uid="uid://qqp85la7gcle" path="res://assests/gifs/parrot-ezgif-split/parrot-png-frames/frame_003.png" id="5_rr1cv"]
 [ext_resource type="Texture2D" uid="uid://bfx0imxmsqfr7" path="res://assests/gifs/parrot-ezgif-split/parrot-png-frames/frame_004.png" id="6_x8dme"]
 [ext_resource type="Texture2D" uid="uid://c1ptg8exnyjai" path="res://assests/gifs/parrot-ezgif-split/parrot-png-frames/frame_005.png" id="7_5eqyn"]
+[ext_resource type="Texture2D" uid="uid://c0bet11npywej" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_000.png" id="8_r6thl"]
+[ext_resource type="Texture2D" uid="uid://b12kilvqr8oqq" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_001.png" id="9_sro2l"]
+[ext_resource type="Texture2D" uid="uid://pky1bk7ympv5" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_002.png" id="10_xt2ie"]
+[ext_resource type="Texture2D" uid="uid://dxju773yta50i" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_003.png" id="11_pdvx0"]
+[ext_resource type="Texture2D" uid="uid://dpv4v38rfv1sj" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_004.png" id="12_koxrr"]
+[ext_resource type="Texture2D" uid="uid://u4h6ej5ksyfc" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_005.png" id="13_5yj5r"]
+[ext_resource type="Texture2D" uid="uid://bjwl4l4y1iskk" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_006.png" id="14_x1vqn"]
+[ext_resource type="Texture2D" uid="uid://b5xsisgs5wgq6" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_007.png" id="15_npipk"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t5w7q"]
 bg_color = Color(0.9137255, 0.6, 0.6, 1)
@@ -24,6 +32,25 @@ frame_4/texture = ExtResource("6_x8dme")
 frame_4/duration = 1.0
 frame_5/texture = ExtResource("7_5eqyn")
 frame_5/duration = 1.0
+
+[sub_resource type="AnimatedTexture" id="AnimatedTexture_gs3dp"]
+frames = 8
+frame_0/texture = ExtResource("8_r6thl")
+frame_0/duration = 0.2
+frame_1/texture = ExtResource("9_sro2l")
+frame_1/duration = 0.2
+frame_2/texture = ExtResource("10_xt2ie")
+frame_2/duration = 0.2
+frame_3/texture = ExtResource("11_pdvx0")
+frame_3/duration = 0.2
+frame_4/texture = ExtResource("12_koxrr")
+frame_4/duration = 0.2
+frame_5/texture = ExtResource("13_5yj5r")
+frame_5/duration = 0.2
+frame_6/texture = ExtResource("14_x1vqn")
+frame_6/duration = 0.22
+frame_7/texture = ExtResource("15_npipk")
+frame_7/duration = 0.22
 
 [node name="Control" type="Control" unique_id=1046513257]
 custom_minimum_size = Vector2(0, 1500)
@@ -117,6 +144,79 @@ text = "Annas Archive"
 [node name="wikipedia" type="Button" parent="VBoxContainer" unique_id=1345804758]
 layout_mode = 2
 text = "Wikipedia"
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="." unique_id=833525896]
+layout_mode = 0
+offset_left = 445.0
+offset_top = 1254.0
+offset_right = 844.0
+offset_bottom = 1339.0
+rotation = -0.18046089
+text = "EVERYTHING IS FAKE. wikipedia.wikipedia.wikipedia.wikipedia.wikipedia."
+fit_content = true
+scroll_active = false
+
+[node name="RichTextLabel5" type="RichTextLabel" parent="." unique_id=113769054]
+layout_mode = 0
+offset_left = 440.00006
+offset_top = 1615.0001
+offset_right = 839.0001
+offset_bottom = 1700.0001
+rotation = -2.268509
+text = "EVERYTHING IS FAKE. wikipedia.wikipedia.wikipedia.wikipedia.wikipedia."
+fit_content = true
+scroll_active = false
+
+[node name="RichTextLabel6" type="RichTextLabel" parent="." unique_id=2065949421]
+layout_mode = 0
+offset_left = 744.99994
+offset_top = 1315.0
+offset_right = 1143.9999
+offset_bottom = 1400.0
+rotation = -5.5127983
+text = "EVERYTHING IS FAKE. wikipedia.wikipedia.wikipedia.wikipedia.wikipedia."
+fit_content = true
+scroll_active = false
+
+[node name="TextureRect5" type="TextureRect" parent="." unique_id=278135250]
+layout_mode = 0
+offset_left = -19.0
+offset_top = 1344.0
+offset_right = 296.0
+offset_bottom = 1552.0
+rotation = 0.28432423
+texture = SubResource("AnimatedTexture_gs3dp")
+expand_mode = 2
+
+[node name="TextureRect5" type="TextureRect" parent="TextureRect5" unique_id=622919718]
+layout_mode = 0
+offset_left = 769.7284
+offset_top = 241.79211
+offset_right = 1084.7284
+offset_bottom = 449.7921
+rotation = -1.8403723
+texture = SubResource("AnimatedTexture_gs3dp")
+expand_mode = 2
+
+[node name="TextureRect5" type="TextureRect" parent="TextureRect5/TextureRect5" unique_id=1725454532]
+layout_mode = 0
+offset_left = 371.80637
+offset_top = 187.53705
+offset_right = 686.8064
+offset_bottom = 395.53705
+rotation = 0.7844796
+texture = SubResource("AnimatedTexture_gs3dp")
+expand_mode = 2
+
+[node name="TextureRect5" type="TextureRect" parent="TextureRect5/TextureRect5/TextureRect5" unique_id=225042102]
+layout_mode = 0
+offset_left = 271.1151
+offset_top = -594.2403
+offset_right = 586.1151
+offset_bottom = -386.2403
+rotation = 1.0601664
+texture = SubResource("AnimatedTexture_gs3dp")
+expand_mode = 2
 
 [connection signal="pressed" from="VBoxContainer/hacker news" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/annas archive" to="." method="_on_button_2_pressed"]

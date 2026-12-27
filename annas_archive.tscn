@@ -15,17 +15,17 @@ size_flags_horizontal = 3
 
 [node name="Panel" type="Panel" parent="." unique_id=1645753223]
 layout_mode = 0
-offset_left = -341.0
-offset_top = 40.0
-offset_right = 1354.0
+offset_left = -551.0
+offset_top = -534.0
+offset_right = 2130.0
 offset_bottom = 1915.0
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1153001185]
 layout_mode = 0
-offset_left = 127.0
-offset_top = 365.0
-offset_right = 1029.0
-offset_bottom = 1500.0
+offset_left = 151.0
+offset_top = 280.0
+offset_right = 1053.0
+offset_bottom = 1415.0
 theme_override_font_sizes/normal_font_size = 50
 theme_override_styles/normal = SubResource("StyleBoxFlat_2i5oj")
 bbcode_enabled = true

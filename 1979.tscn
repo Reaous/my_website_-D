@@ -1,0 +1,219 @@
+[gd_scene format=3 uid="uid://b3x81megnufac"]
+
+[ext_resource type="Texture2D" uid="uid://d34fw1mvatxw7" path="res://assests/gifs/lovelooking-gif-4327_512-ezgif-split/lovelooking-gif-4327_512-png-frames/frame_000.png" id="1_3pv5q"]
+[ext_resource type="Script" uid="uid://dmnx2xg3bkjmm" path="res://1979.gd" id="1_ue8oi"]
+[ext_resource type="Texture2D" uid="uid://0qrbh4ebpfwl" path="res://assests/gifs/lovelooking-gif-4327_512-ezgif-split/lovelooking-gif-4327_512-png-frames/frame_001.png" id="2_8h4vk"]
+[ext_resource type="Texture2D" uid="uid://vfa8yukyn0ek" path="res://assests/gifs/lovelooking-gif-4327_512-ezgif-split/lovelooking-gif-4327_512-png-frames/frame_002.png" id="3_ot7n0"]
+[ext_resource type="Texture2D" uid="uid://cmce1t0wp276c" path="res://assests/gifs/lovelooking-gif-4327_512-ezgif-split/lovelooking-gif-4327_512-png-frames/frame_003.png" id="4_xv5qo"]
+[ext_resource type="Texture2D" uid="uid://t3g2arlxx2o2" path="res://assests/gifs/lovelooking-gif-4327_512-ezgif-split/lovelooking-gif-4327_512-png-frames/frame_004.png" id="5_7pdah"]
+[ext_resource type="Texture2D" uid="uid://c0bet11npywej" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_000.png" id="6_461m0"]
+[ext_resource type="Texture2D" uid="uid://b12kilvqr8oqq" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_001.png" id="7_ue8oi"]
+[ext_resource type="Texture2D" uid="uid://pky1bk7ympv5" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_002.png" id="8_rcafa"]
+[ext_resource type="Texture2D" uid="uid://dxju773yta50i" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_003.png" id="9_2m12i"]
+[ext_resource type="Texture2D" uid="uid://dpv4v38rfv1sj" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_004.png" id="10_05u7i"]
+[ext_resource type="Texture2D" uid="uid://u4h6ej5ksyfc" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_005.png" id="11_sq3h7"]
+[ext_resource type="Texture2D" uid="uid://bjwl4l4y1iskk" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_006.png" id="12_1xgc3"]
+[ext_resource type="Texture2D" uid="uid://b5xsisgs5wgq6" path="res://assests/gifs/angeljs-butterfly-5707-ezgif-split (1)/angeljs-butterfly-5707-png-frames/frame_007.png" id="13_3ekdm"]
+[ext_resource type="AudioStream" uid="uid://dek6kn1p3b5jm" path="res://assests/music/cave.mp3" id="15_rcafa"]
+
+[sub_resource type="AnimatedTexture" id="AnimatedTexture_bn0o6"]
+frames = 5
+frame_0/texture = ExtResource("1_3pv5q")
+frame_0/duration = 0.49
+frame_1/texture = ExtResource("2_8h4vk")
+frame_1/duration = 0.03
+frame_2/texture = ExtResource("3_ot7n0")
+frame_2/duration = 0.49
+frame_3/texture = ExtResource("4_xv5qo")
+frame_3/duration = 0.59
+frame_4/texture = ExtResource("5_7pdah")
+frame_4/duration = 0.68
+
+[sub_resource type="AnimatedTexture" id="AnimatedTexture_7jwkm"]
+frames = 8
+frame_0/texture = ExtResource("6_461m0")
+frame_0/duration = 0.2
+frame_1/texture = ExtResource("7_ue8oi")
+frame_1/duration = 0.2
+frame_2/texture = ExtResource("8_rcafa")
+frame_2/duration = 0.2
+frame_3/texture = ExtResource("9_2m12i")
+frame_3/duration = 0.2
+frame_4/texture = ExtResource("10_05u7i")
+frame_4/duration = 0.2
+frame_5/texture = ExtResource("11_sq3h7")
+frame_5/duration = 0.2
+frame_6/texture = ExtResource("12_1xgc3")
+frame_6/duration = 0.22
+frame_7/texture = ExtResource("13_3ekdm")
+frame_7/duration = 0.22
+
+[node name="Control" type="Control" unique_id=1858514798]
+custom_minimum_size = Vector2(0, 7000)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 42.0
+offset_top = -3932.0
+offset_right = 144.0
+offset_bottom = 1764.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+script = ExtResource("1_ue8oi")
+
+[node name="Panel" type="Panel" parent="." unique_id=1755801236]
+layout_mode = 0
+offset_left = -888.0
+offset_top = -221.0
+offset_right = 2001.0
+offset_bottom = 2279.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1941716792]
+layout_mode = 0
+offset_left = -205.0
+offset_top = -48.0
+offset_right = 1526.0
+offset_bottom = 796.0
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect" type="TextureRect" parent="TextureRect" unique_id=574382277]
+layout_mode = 0
+offset_left = -97.0
+offset_top = 615.0
+offset_right = 5389.6816
+offset_bottom = 1459.0
+rotation = 0.115055
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=634005357]
+layout_mode = 0
+offset_left = -128.00003
+offset_top = 1254.0
+offset_right = 1221.368
+offset_bottom = 1858.0
+rotation = -0.09568748
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=1789954413]
+layout_mode = 0
+offset_left = -64.000015
+offset_top = 1533.0
+offset_right = 1927.8638
+offset_bottom = 2137.0
+rotation = 0.15313517
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect" type="TextureRect" parent="TextureRect3" unique_id=1838464979]
+layout_mode = 0
+offset_left = 268.97003
+offset_top = 1308.282
+offset_right = 1999.97
+offset_bottom = 2152.282
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect" type="TextureRect" parent="TextureRect3/TextureRect" unique_id=1412822578]
+layout_mode = 0
+offset_left = -97.0
+offset_top = 615.0
+offset_right = 5389.6816
+offset_bottom = 1459.0
+rotation = 0.115055
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect2" type="TextureRect" parent="TextureRect3" unique_id=997857171]
+layout_mode = 0
+offset_left = 345.97
+offset_top = 2610.2822
+offset_right = 1695.338
+offset_bottom = 3214.2822
+rotation = -0.09568748
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect3" type="TextureRect" parent="TextureRect3" unique_id=1274126558]
+layout_mode = 0
+offset_left = 409.9699
+offset_top = 2889.2817
+offset_right = 2401.8337
+offset_bottom = 3493.2817
+rotation = 0.15313517
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect4" type="TextureRect" parent="TextureRect3" unique_id=443453417]
+layout_mode = 0
+offset_left = 2048.78
+offset_top = 3519.6145
+offset_right = 3064.78
+offset_bottom = 5217.3633
+rotation = 1.687076
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect" type="TextureRect" parent="TextureRect3/TextureRect4" unique_id=315787708]
+layout_mode = 0
+offset_left = 53.44095
+offset_top = -1001.41656
+offset_right = 1784.441
+offset_bottom = -157.41656
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect" type="TextureRect" parent="TextureRect3/TextureRect4/TextureRect" unique_id=38720659]
+layout_mode = 0
+offset_left = -158.35425
+offset_top = 749.8506
+offset_right = 5328.327
+offset_bottom = 1593.8506
+rotation = 0.115055
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect2" type="TextureRect" parent="TextureRect3/TextureRect4" unique_id=772107020]
+layout_mode = 0
+offset_left = 91.65723
+offset_top = 418.5082
+offset_right = 1441.025
+offset_bottom = 1022.5082
+rotation = -0.09568748
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect3" type="TextureRect" parent="TextureRect3/TextureRect4" unique_id=102848910]
+layout_mode = 0
+offset_left = 349.96234
+offset_top = 519.52423
+offset_right = 2341.826
+offset_bottom = 1123.5244
+rotation = 0.15313517
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect4" type="TextureRect" parent="TextureRect3/TextureRect4" unique_id=1507457411]
+layout_mode = 0
+offset_left = 2143.86
+offset_top = -659.4833
+offset_right = 3159.8599
+offset_bottom = 1038.2655
+rotation = 1.687076
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect4" type="TextureRect" parent="." unique_id=1800216251]
+layout_mode = 0
+offset_left = 1574.81
+offset_top = 2163.3325
+offset_right = 2590.81
+offset_bottom = 3861.0815
+rotation = 1.687076
+texture = SubResource("AnimatedTexture_bn0o6")
+
+[node name="TextureRect5" type="TextureRect" parent="." unique_id=2086978066]
+layout_mode = 0
+offset_left = 655.0
+offset_top = 5452.0
+offset_right = 1239.0
+offset_bottom = 5923.0
+texture = SubResource("AnimatedTexture_7jwkm")
+expand_mode = 2
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1362691216]
+stream = ExtResource("15_rcafa")
+pitch_scale = 0.78
+autoplay = true
+
+[connection signal="mouse_entered" from="TextureRect5" to="." method="_on_texture_rect_5_mouse_entered"]

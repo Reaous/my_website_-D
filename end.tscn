@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bw0mdyi75n1ku"]
+
+[ext_resource type="Texture2D" uid="uid://dwryhlsevw7we" path="res://assests/images/end_stars.jpg" id="1_n735c"]
+
+[node name="Control" type="Control" unique_id=1676990671]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=869233881]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 658.0
+texture = ExtResource("1_n735c")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1234780225]
+layout_mode = 0
+offset_left = 309.0
+offset_top = 194.0
+offset_right = 1056.0
+offset_bottom = 332.0
+theme_override_font_sizes/normal_font_size = 50
+text = "You followed the butterfly.        Why?"
+fit_content = true
+scroll_active = false
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=806567087]
+layout_mode = 0
+offset_left = 558.0
+offset_top = 435.0
+offset_right = 733.0
+offset_bottom = 477.0
+theme_override_font_sizes/normal_font_size = 30
+text = "Fin."
+fit_content = true
+scroll_active = false

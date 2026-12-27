@@ -7,6 +7,7 @@ extends Control
 @onready var is_going_back : bool = false
 @onready var menu_button: MenuButton = $VBoxContainer/PanelContainer/GridContainer/MenuButton
 @onready var bookmark_scenes : Dictionary ={0 : "yourwebsite.com"}
+@onready var searchbad: LineEdit = $VBoxContainer/PanelContainer/GridContainer/searchbad
 
 
 ##the webpages scenes uh uh uh im tired asf fuck me
@@ -17,10 +18,12 @@ const WIKIPEDIA_COM = preload("uid://cwa05epn3hskr")
 const CROSSAINT = preload("uid://dsq3m08rx37rr")
 const CAT = preload("uid://c2va60k41v351")
 const HACKCLUB = preload("uid://b4gccy4714esx")
+const _1979 = preload("uid://b3x81megnufac")
+const END = preload("uid://bw0mdyi75n1ku")
 
 
 var dict_names = {"hackernews.com":HACKERNEWS_COM , "yourwebsite.com":_1,"annasarchive.com":ANNAS_ARCHIVE,"wikipedia.com":WIKIPEDIA_COM ,
-					"croissant.com":CROSSAINT , "cat.com":CAT, "hackclub.com":HACKCLUB}
+					"croissant.com":CROSSAINT , "cat.com":CAT, "hackclub.com":HACKCLUB, "1979.com":_1979 , "end.com":END}
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -45,6 +48,7 @@ func change_the_scene(scene_name) :
 		current_page = scene_to_be_inst
 		scroll_container.scroll_vertical = 0
 		current_scene_name = scene_name
+		searchbad.placeholder_text = scene_name
 		is_going_back = false
 
 
@@ -61,3 +65,10 @@ func _on_menu_button_pressed(id:int)-> void:
 		popup.set_item_checked(i,i==index)
 	if bookmark_scenes.has(id):
 		change_the_scene(bookmark_scenes[id])
+
+
+func _on_button_2_text_submitted(new_text: String) -> void:
+	if dict_names.has(new_text):
+		change_the_scene(new_text)
+	elif dict_names.has(new_text +"com"):
+		change_the_scene(new_text + "com")

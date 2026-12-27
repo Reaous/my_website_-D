@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://bi175gsbnb151"
+path="res://.godot/imported/angeljs-butterfly-5707.gif-2bd1e2ef3c5d285271a82fd71cb856b9.tres"
+
+[deps]
+
+source_file="res://assests/gifs/angeljs-butterfly-5707.gif"
+dest_files=["res://.godot/imported/angeljs-butterfly-5707.gif-2bd1e2ef3c5d285271a82fd71cb856b9.tres"]
+
+[params]
+
+frames_per_second=30
